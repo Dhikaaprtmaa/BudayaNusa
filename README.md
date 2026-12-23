@@ -25,7 +25,7 @@ Proyek Ujian Akhir Semester (UAS) Mata Kuliah **Sains Data**.
    streamlit run app.py
    ```
 
-## ☁️ Cara Deploy ke Streamlit Community Cloud (Untuk Bonus +5 Poin)
+## ☁️ Cara Deploy ke Streamlit Community Cloud 
 1. Unggah `app.py`, `requirements.txt`, `README.md`, folder `knowledge_base/`, dan `faiss_seni_budaya_db/` ke repositori GitHub. Pastikan `.env` dan virtualenv (`venv/`) tidak ikut terunggah.
 2. Buka [share.streamlit.io](https://share.streamlit.io) dan login dengan akun GitHub.
 3. Klik **New app**, pilih repositori Anda, dan atur **Main file path** ke `app.py`.
