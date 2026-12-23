@@ -18,7 +18,7 @@ Proyek Ujian Akhir Semester (UAS) Mata Kuliah **Sains Data**.
    ```
 2. Salin `.env.sample` menjadi `.env` dan isi `GEMINI_API_KEY` Anda:
    ```bash
-   cp .env.example .env
+   cp .env.sample .env
    ```
 3. Jalankan aplikasi web Streamlit:
    ```bash
